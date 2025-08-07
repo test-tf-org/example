@@ -4,6 +4,6 @@
 
 {
   depend_on_everything = pkgs.writeText "ci_results.json" ''
-    a thing in ci
+    a thing in ci 2uah2
   '';
 }
